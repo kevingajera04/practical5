@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Marwadi University - Rajkot</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .navbar {
+            background: #003366;
+            color: white;
+            padding: 12px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar .title {
+            margin-left: 20px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .navbar .nav-links {
+            margin-right: 25px;
+        }
+
+        .navbar .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        .sidebar {
+            width: 200px;
+            background: #e0071b;
+            height: calc(100vh - 46px);
+            position: fixed;
+            top: 46px;
+            left: 0;
+            color: white;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar ul li {
+            padding: 20px 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .sidebar ul li:hover {
+            background: #c50016;
+        }
+
+        .main-content {
+            margin-left: 220px;
+            margin-top: 50px;
+            padding: 10px 30px;
+        }
+
+        .main-content h2 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .placements-container {
+            display: flex;
+        }
+
+        .placement-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+            margin-right: 20px;
+            padding: 25px 35px;
+            min-width: 220px;
+            text-align: center;
+        }
+
+        .placement-card:last-child {
+            margin-right: 0;
+        }
+
+        .placement-card .profile {
+            font-weight: bold;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .placement-card .name {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .placement-card .company {
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .placement-card .package {
+            font-size: 15px;
+        }
+
+        @media (max-width: 700px) {
+
+            .navbar,
+            .main-content {
+                margin-left: 0;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .placements-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .placement-card {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <span class="title">Marwadi University - Rajkot</span>
+        <span class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+        </span>
+    </div>
+
+    <div class="sidebar">
+        <ul>
+            <li>Home</li>
+            <li>Placement</li>
+            <li>Recruitment</li>
+            <li>Faculty</li>
+            <li>News</li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2>Recent Placements</h2>
+        <div class="placements-container">
+            <div class="placement-card">
+                <div class="profile">Profile</div>
+                <div class="name">VIREN BODAR</div>
+                <div class="company">L&T PVT LTD</div>
+                <div class="package">Package: ₹4.5 LPA</div>
+            </div>
+            <div class="placement-card">
+                <div class="profile">Profile</div>
+                <div class="name">DEEP FACHRA</div>
+                <div class="company">TCS</div>
+                <div class="package">Package: ₹6LPA</div>
+            </div>
+            <div class="placement-card">
+                <div class="profile">Profile</div>
+                <div class="name">MEET VEKARIYA</div>
+                <div class="company">WIPRO</div>
+                <div class="package">Package: ₹8 LPA</div>
+            </div>
+            <div class="placement-card">
+                <div class="profile">Profile</div>
+                <div class="name">SUJEN RAMANI</div>
+                <div class="company">INFOSYS</div>
+                <div class="package">Package: ₹10 LPA</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
